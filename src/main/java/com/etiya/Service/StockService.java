@@ -1,4 +1,4 @@
-package com.etiya;
+package com.etiya.Service;
 
 public class StockService {
 }

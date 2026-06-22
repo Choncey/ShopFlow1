@@ -1,4 +1,6 @@
-package com.etiya;
+package com.etiya.LogerLogic;
+
+import com.etiya.Loggerr.Logger;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,4 +1,6 @@
-package com.etiya;
+package com.etiya.LogerLogic;
+
+import com.etiya.Loggerr.Logger;
 
 public class FilteredLogger extends Logger {
     private Logger wrapped;

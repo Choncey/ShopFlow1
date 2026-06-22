@@ -1,4 +1,4 @@
-package com.etiya;
+package com.etiya.Loggerr;
 
 public class EmailLogger extends Logger {
     @Override
